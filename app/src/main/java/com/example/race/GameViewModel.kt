@@ -49,7 +49,7 @@ class GameViewModel: ViewModel() {
 
     fun toggleGame() {
         if (gameRunning) {
-            
+
             gameRunning = false
         } else {
             // 準備開始新遊戲：重設狀態和馬匹位置 (符合作業要求)
